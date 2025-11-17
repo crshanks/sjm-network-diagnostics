@@ -1,0 +1,33 @@
+# Environment files with secrets
+sjm.env
+config/sjm.env
+
+# Log files
+*.log
+sjm-diagnostics-*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+.temp/
+
+# Docker volumes
+data/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Node modules (if any)
+node_modules/
